@@ -4,6 +4,7 @@ extends Node
 
 func _on_key_collected() -> void:
     keys_collected += 1
+    print("Keys collected: %d" % keys_collected)
 
 func _ready() -> void:
     pass

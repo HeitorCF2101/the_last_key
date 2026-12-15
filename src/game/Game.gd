@@ -1,6 +1,6 @@
 extends Node
 
-@onready var keys := get_tree().get_nodes_in_group("Key")
+@onready var keys := get_tree().get_nodes_in_group("Keys")
 @onready var player := get_tree().get_nodes_in_group("Player")[0]
 
 func _ready() -> void:
