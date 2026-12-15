@@ -5,7 +5,7 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6sc8f"]
 
-[node name="Player" type="CharacterBody2D" unique_id=527293897]
+[node name="Player" type="CharacterBody2D" unique_id=527293897 groups=["Player"]]
 script = ExtResource("1_chb7w")
 
 [node name="PhisicsCollision" type="CollisionShape2D" parent="." unique_id=1809829822]
