@@ -28,6 +28,7 @@ project/assembly_name="TheLastKey"
 
 Player=""
 Keys=""
+ScratchScenes="Cenas de teste que não entram no projeto final"
 
 [input]
 
