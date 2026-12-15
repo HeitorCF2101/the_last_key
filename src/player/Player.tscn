@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://bfe6y3c33qi8y" path="res://src/components/inventory/Inventory.tscn" id="3_g641l"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_g641l"]
+font_size = 15
+font_color = Color(0.83137256, 1, 1, 1)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6sc8f"]
 
@@ -25,12 +27,13 @@ scale = Vector2(11.536205, 6.4750857)
 script = ExtResource("3_3ojaj")
 
 [node name="KeyCountLabel" type="Label" parent="Control" unique_id=394746940]
+texture_filter = 2
 layout_mode = 0
 offset_left = 34.24003
 offset_top = 2.934324
 offset_right = 74.24003
 offset_bottom = 25.934324
-scale = Vector2(0.08520133, 0.14941643)
+scale = Vector2(0.08173398, 0.13088386)
 label_settings = SubResource("LabelSettings_g641l")
 
 [node name="PhisicsCollision" type="CollisionShape2D" parent="." unique_id=1809829822]

@@ -4,7 +4,7 @@ extends Control
 
 func _on_key_collected(key_count: int) -> void:
 	key_count_label.text = "Keys: %d" % key_count
-	pass
+	return
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

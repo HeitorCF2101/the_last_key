@@ -5,12 +5,10 @@ extends Node
 @onready var ui_control = player.ui_control
 
 func _ready() -> void:
-	var key_count = 0
-	key_count = player.inventory.key_count
-
 	for key in keys:
 		key.key_collected.connect(player.inventory._on_key_collected)
-		key.key_collected.connect(ui_control._on_key_collected, key_count)
+
+	player.inventory.inventory_updated.connect(ui_control._on_key_collected)
 
 func _process(_delta: float) -> void:
 	pass
