@@ -8,4 +8,9 @@ func _ready() -> void:
         key.key_collected.connect(player.inventory._on_key_collected)
 
 func _process(_delta: float) -> void:
-    pass
+    if player.inventory.keys_collected == keys.size():
+        print("All keys collected!")
+        queue_free()
+
+    else:
+        return
