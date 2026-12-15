@@ -1,18 +1,21 @@
 [gd_scene format=3 uid="uid://dtfyi8d8cr6ax"]
 
 [ext_resource type="PackedScene" uid="uid://blxovwryqlapv" path="res://src/player/Player.tscn" id="1_ejjai"]
+[ext_resource type="PackedScene" uid="uid://cy5b63y6w6mvc" path="res://src/game/Game.tscn" id="1_rru7u"]
 [ext_resource type="PackedScene" uid="uid://bg8uyws55j3dj" path="res://src/key/Key.tscn" id="2_cdh1k"]
 
 [node name="Node2D" type="Node2D" unique_id=450208132]
 
-[node name="Player" parent="." unique_id=527293897 instance=ExtResource("1_ejjai")]
+[node name="Game" parent="." unique_id=416786716 instance=ExtResource("1_rru7u")]
+
+[node name="Player" parent="Game" unique_id=527293897 instance=ExtResource("1_ejjai")]
 position = Vector2(540, 360)
 
-[node name="Key" parent="." unique_id=1361095094 instance=ExtResource("2_cdh1k")]
+[node name="Key1" parent="Game" unique_id=1361095094 groups=["Keys"] instance=ExtResource("2_cdh1k")]
 position = Vector2(226, 337)
 
-[node name="Key2" parent="." unique_id=1753387582 instance=ExtResource("2_cdh1k")]
+[node name="Key2" parent="Game" unique_id=1753387582 groups=["Keys"] instance=ExtResource("2_cdh1k")]
 position = Vector2(212, 274)
 
-[node name="Key3" parent="." unique_id=1348328983 instance=ExtResource("2_cdh1k")]
+[node name="Key3" parent="Game" unique_id=1348328983 groups=["Keys"] instance=ExtResource("2_cdh1k")]
 position = Vector2(168, 400)

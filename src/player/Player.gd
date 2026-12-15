@@ -2,6 +2,8 @@ extends CharacterBody2D
 
 const SPEED : float = 200.0
 
+@onready var inventory = $Inventory
+
 func _ready() -> void:
     pass
 

@@ -3,8 +3,11 @@ extends Area2D
 @onready var animated_sprite = $AnimatedSprite2D
 @onready var collision = $CollisionShape2D
 
+signal key_collected
+
 func get_collected(body: Node2D) -> void:
 	if body.is_in_group("Player"):
+		emit_signal("key_collected")
 		queue_free()
 	else:
 		return

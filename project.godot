@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TheLastKey"
-run/main_scene="uid://blxovwryqlapv"
+run/main_scene="uid://dtfyi8d8cr6ax"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -27,6 +27,7 @@ project/assembly_name="TheLastKey"
 [global_group]
 
 Player=""
+Keys=""
 
 [input]
 
