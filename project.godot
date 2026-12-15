@@ -27,6 +27,7 @@ project/assembly_name="TheLastKey"
 [global_group]
 
 Player=""
+Keys=""
 
 [input]
 

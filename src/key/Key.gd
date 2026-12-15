@@ -8,6 +8,7 @@ signal key_collected
 func get_collected(body: Node2D) -> void:
 	if body.is_in_group("Player"):
 		emit_signal("key_collected")
+		print("Key collected!")
 		queue_free()
 	else:
 		return

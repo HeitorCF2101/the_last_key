@@ -9,6 +9,8 @@
 [node name="Player" type="CharacterBody2D" unique_id=527293897 groups=["Player"]]
 script = ExtResource("1_chb7w")
 
+[node name="Inventory" parent="." unique_id=53324864 instance=ExtResource("3_g641l")]
+
 [node name="PhisicsCollision" type="CollisionShape2D" parent="." unique_id=1809829822]
 shape = SubResource("RectangleShape2D_6sc8f")
 
@@ -19,5 +21,3 @@ texture = ExtResource("1_tehm3")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2019237776]
 zoom = Vector2(2.5, 2.5)
 position_smoothing_enabled = true
-
-[node name="Inventory" parent="." unique_id=53324864 instance=ExtResource("3_g641l")]
