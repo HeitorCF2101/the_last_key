@@ -23,19 +23,20 @@ func _process(_delta: float) -> void:
 	var player := get_parent() as CharacterBody2D
 	if player != null and player.velocity.length_squared() > 0.0:
 		_last_direction = player.velocity.normalized()
-		position = player.position + _last_direction * ATTACK_REACH
 
 	if Input.is_action_just_pressed("attack"):
-		animation.play(swing_animation_name)
 		_start_attack()
+
 
 func _start_attack() -> void:
 	if _is_attacking:
 		return
 
 	_is_attacking = true
+
 	hitbox.position = _last_direction * ATTACK_REACH
 	hitbox.monitoring = true
+	animation.play(swing_animation_name)
 	await get_tree().create_timer(ATTACK_DURATION).timeout
 
 	hitbox.monitoring = false

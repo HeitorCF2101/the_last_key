@@ -18,8 +18,6 @@ script = ExtResource("1_chb7w")
 [node name="Inventory" parent="." unique_id=53324864 instance=ExtResource("3_g641l")]
 
 [node name="Attack" parent="." unique_id=37175033 instance=ExtResource("3_565yv")]
-damage = 10
-swing_animation_name = "swing1"
 
 [node name="Control" type="Control" parent="." unique_id=2034178861]
 layout_mode = 3

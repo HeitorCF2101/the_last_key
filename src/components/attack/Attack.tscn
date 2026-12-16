@@ -4,7 +4,6 @@
 [ext_resource type="Texture2D" uid="uid://c1877koencrcb" path="res://assets/attacks/SwingAttack1.png" id="2_1dnmx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hitbox"]
-size = Vector2(24, 24)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qjn3p"]
 atlas = ExtResource("2_1dnmx")
@@ -46,6 +45,54 @@ region = Rect2(256, 0, 32, 32)
 atlas = ExtResource("2_1dnmx")
 region = Rect2(288, 0, 32, 32)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_1dnmx"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hiby1"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_siyqu"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nr5ad"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wpltx"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yx81k"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mtjmd"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8fw1b"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gg7ho"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eo5pu"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hnos3"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b25u0"]
+atlas = ExtResource("2_1dnmx")
+region = Rect2(352, 0, 32, 32)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_hiby1"]
 animations = [{
 "frames": [],
@@ -83,16 +130,53 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_nuuvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1dnmx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1dnmx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hiby1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_siyqu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nr5ad")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wpltx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yx81k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mtjmd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8fw1b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gg7ho")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eo5pu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hnos3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b25u0")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"swing1",
-"speed": 36.0
+"speed": 12.0
 }]
 
 [node name="Attack" type="Node2D" unique_id=75037110 groups=["Custom Components"]]
 script = ExtResource("1_fri6c")
-damage = null
-swing_animation_name = null
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=1978869840]
 position = Vector2(20, 0)
@@ -100,9 +184,12 @@ collision_layer = 0
 monitoring = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=745000031]
+position = Vector2(-10, -1.5)
 shape = SubResource("RectangleShape2D_hitbox")
 
 [node name="AttackAnimation" type="AnimatedSprite2D" parent="." unique_id=328837503]
 texture_filter = 1
+position = Vector2(16, 0)
+scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_hiby1")
 animation = &"swing1"
