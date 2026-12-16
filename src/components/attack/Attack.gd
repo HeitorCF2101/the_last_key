@@ -13,6 +13,7 @@ const ATTACK_REACH := 20.0
 
 var _last_direction := Vector2.RIGHT
 var _is_attacking := false
+var _next_attack_backwards := false
 
 func _ready() -> void:
 	hitbox.body_entered.connect(_on_hitbox_body_entered)
@@ -29,6 +30,7 @@ func _process(_delta: float) -> void:
 
 
 func _start_attack() -> void:
+
 	if _is_attacking:
 		return
 
@@ -36,7 +38,14 @@ func _start_attack() -> void:
 
 	hitbox.position = _last_direction * ATTACK_REACH
 	hitbox.monitoring = true
-	animation.play(swing_animation_name)
+	
+	if _next_attack_backwards:
+		animation.play(swing_animation_name, -1.0, true)
+	else:
+		animation.play(swing_animation_name)
+
+	_next_attack_backwards = not _next_attack_backwards
+
 	await get_tree().create_timer(ATTACK_DURATION).timeout
 
 	hitbox.monitoring = false
