@@ -2,5 +2,16 @@
 
 [ext_resource type="Script" uid="uid://cbaa8dmqignbv" path="res://src/components/attack/Attack.gd" id="1_fri6c"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hitbox"]
+size = Vector2(24, 24)
+
 [node name="Attack" type="Node" unique_id=37175033]
 script = ExtResource("1_fri6c")
+
+[node name="Hitbox" type="Area2D" parent="."]
+position = Vector2(20, 0)
+collision_layer = 0
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+shape = SubResource("RectangleShape2D_hitbox")

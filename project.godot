@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TheLastKey"
-run/main_scene="uid://dtfyi8d8cr6ax"
+run/main_scene="uid://bor5xh3n835wb"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
