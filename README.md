@@ -2,7 +2,7 @@
 
 ## Ferramentas utilizadas
 
-- Godot Engine 4.7.2
+- Godot Engine 4.8
 - Aseprite
 - Visual Studio Code
 - GitHub

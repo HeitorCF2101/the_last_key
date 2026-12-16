@@ -2,7 +2,15 @@ extends CharacterBody2D
 
 const SPEED : float = 200.0
 
+# UI Nodes
+@onready var ui_control = $Control
+@onready var ui_keycount = $Control/KeyCountLabel
+
+# Custom Components
 @onready var inventory = $Inventory
+
+# Native Nodes
+@onready var camera = $Camera2D
 
 func _ready() -> void:
     pass
