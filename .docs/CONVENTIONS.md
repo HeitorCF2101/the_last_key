@@ -3,7 +3,7 @@
 ## Código
 
 - Use `PascalCase` para arquivos, scripts, classes e cenas.
-- Use `camelCase` para variáveis e funções.
+- Use `snake_case` para variáveis e funções.
 - Use nomes descritivos, em inglês, sem abreviações desnecessárias.
 - Organize arquivos por funcionalidade, como `Player`, `Maps` e `Assets`.
 - Mantenha funções e classes pequenas, com uma responsabilidade clara.
