@@ -99,7 +99,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"swing1",
-"speed": 36.0
+"speed": 48.0
 }]
 
 [node name="Attack" type="Node2D" unique_id=75037110 groups=["Custom Components"]]

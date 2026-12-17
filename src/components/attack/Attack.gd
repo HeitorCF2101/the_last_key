@@ -2,7 +2,7 @@ extends Node2D
 
 signal attack_hit(damage: int)
 
-const ATTACK_DURATION := 0.2
+const ATTACK_DURATION := 0.20
 const ATTACK_REACH := 20.0
 
 @export var damage: int = 10
@@ -22,8 +22,11 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	var player := get_parent() as CharacterBody2D
-	if player != null and player.velocity.length_squared() > 0.0:
-		_last_direction = player.velocity.normalized()
+
+	var mouse_position := get_global_mouse_position()
+
+	if player != null:
+		_last_direction = (mouse_position - player.position).normalized()
 
 	if Input.is_action_just_pressed("attack"):
 		_start_attack()
@@ -35,6 +38,9 @@ func _start_attack() -> void:
 		return
 
 	_is_attacking = true
+
+	animation.position = _last_direction * ATTACK_REACH
+	animation.global_rotation = _last_direction.angle()
 
 	hitbox.position = _last_direction * ATTACK_REACH
 	hitbox.monitoring = true
