@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bor5xh3n835wb"]
+
+[ext_resource type="PackedScene" uid="uid://cy5b63y6w6mvc" path="res://src/game/Game.tscn" id="1_xre04"]
+[ext_resource type="PackedScene" uid="uid://blxovwryqlapv" path="res://src/player/Player.tscn" id="2_32o2v"]
+[ext_resource type="PackedScene" uid="uid://bg8uyws55j3dj" path="res://src/key/Key.tscn" id="3_rec6y"]
+
+[node name="DebugScene" type="Node2D" unique_id=450208132 groups=["ScratchScenes"]]
+
+[node name="Game" parent="." unique_id=416786716 instance=ExtResource("1_xre04")]
+
+[node name="Player" parent="Game" unique_id=527293897 instance=ExtResource("2_32o2v")]
+position = Vector2(540, 360)
+
+[node name="Key1" parent="Game" unique_id=1361095094 groups=["Keys"] instance=ExtResource("3_rec6y")]
+position = Vector2(226, 337)
+
+[node name="Key2" parent="Game" unique_id=1753387582 groups=["Keys"] instance=ExtResource("3_rec6y")]
+position = Vector2(212, 274)
+
+[node name="Key3" parent="Game" unique_id=1348328983 groups=["Keys"] instance=ExtResource("3_rec6y")]
+position = Vector2(168, 400)

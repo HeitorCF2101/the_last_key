@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://nqdttbiopqtf" path="res://src/player/Player.gd" id="1_chb7w"]
 [ext_resource type="Texture2D" uid="uid://3fuswu4xbpo7" path="res://assets/player/PlayerPlaceholder.png" id="1_tehm3"]
 [ext_resource type="Script" uid="uid://n6ocul1kfe5j" path="res://src/player/UiControl.gd" id="3_3ojaj"]
+[ext_resource type="PackedScene" uid="uid://cmgwycfy3mj7g" path="res://src/components/attack/Attack.tscn" id="3_565yv"]
 [ext_resource type="PackedScene" uid="uid://bfe6y3c33qi8y" path="res://src/components/inventory/Inventory.tscn" id="3_g641l"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_g641l"]
@@ -15,6 +16,8 @@ font_color = Color(0.83137256, 1, 1, 1)
 script = ExtResource("1_chb7w")
 
 [node name="Inventory" parent="." unique_id=53324864 instance=ExtResource("3_g641l")]
+
+[node name="Attack" parent="." unique_id=37175033 instance=ExtResource("3_565yv")]
 
 [node name="Control" type="Control" parent="." unique_id=2034178861]
 layout_mode = 3
