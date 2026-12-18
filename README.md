@@ -2,7 +2,7 @@
 
 ## Visão geral
 
-TheLastKey é um protótipo 2D de exploração em masmorras. O jogador atravessa salas, derrota inimigos, coleta três chaves e usa o portal de saída enquanto foge de um globin gigante.
+The Last Key é um protótipo 2D de exploração em masmorras. O jogador atravessa salas, derrota inimigos, coleta três chaves e usa o portal de saída enquanto foge de um globin gigante.
 
 O projeto é uma oportunidade de praticar desenvolvimento de jogos, design de níveis, programação, arte e controle de versão no GitHub.
 
@@ -30,11 +30,11 @@ As convenções e regras de uso da IA estão em [.docs/CONVENTIONS.md](.docs/CON
 
 ### Incluído
 
-- Um personagem jogável com animações básicas de movimento, ataque e morte.
+- Um personagem jogável com animações basicas de movimento, ataque e morte.
 - Uma masmorra com cinco salas conectadas e um portal de saída.
 - Paredes, chão e objetos básicos.
 - Três chaves.
-- Um globin gigante com movimento, ataque e detecção por som, movimento e coleta de chaves.
+- Um globin gigante com movimento, ataque e detecção por som e coleta de chaves.
 - Dois tipos de inimigos básicos.
 - Ataque corpo a corpo.
 - Adagas de arremesso, martelo, poção de cura e escudo temporário.
