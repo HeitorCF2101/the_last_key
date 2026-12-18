@@ -2,3 +2,5 @@
 .godot/
 /android/
 scratch/
+
+.vscode/settings.json
