@@ -3,4 +3,5 @@
 /android/
 scratch/
 
+# VS Code settings
 .vscode/settings.json

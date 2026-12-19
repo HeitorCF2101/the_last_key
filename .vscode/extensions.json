@@ -1,0 +1,13 @@
+{
+    "recommendations": [
+        "geequlim.godot-tools",
+        "justburntpixels.godot-tab-formatter",
+        "alfish.godot-files",
+        "woberg.godot-dotnet-tools",
+        "altamkp.godot-docs-vscode-csharp",
+        "ms-dotnettools.csdevkit",
+        "ms-dotnettools.csharp",
+        "EditorConfig.EditorConfig",
+        "GitHub.vscode-pull-request-github"
+    ]
+}
