@@ -31,7 +31,7 @@ As convenções e regras de uso da IA estão em [.docs/CONVENTIONS.md](.docs/CON
 ### Incluído
 
 - Um personagem jogável com animações basicas de movimento, ataque e morte.
-- Uma masmorra com cinco salas conectadas e um portal de saída.
+- Uma masmorra com cinco salas perigosas conectadas e um portal de saída.
 - Paredes, chão e objetos básicos.
 - Três chaves.
 - Um globin gigante com movimento, ataque e detecção por som e coleta de chaves.
